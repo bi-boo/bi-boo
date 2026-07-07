@@ -1,0 +1,83 @@
+[profile]
+name = "重音 / bi-boo"
+
+intro = [
+  "我做一些自己会长期用下去的工具，主要围绕 AI 工作流、语音输入、会议记录和本地效率软件。",
+  "这些项目大多来自真实工作场景：每天要反复输入长文本、开会要可靠录音、Agent 需要稳定规则、浏览器里有些操作不该重复点。能留下来的项目，通常是因为它确实省掉了一段手工流程。",
+]
+
+focus = [
+  "**AI 工作流**：Claude Code / Codex 的规则、Agent、记忆、Skill、Hook 和终端配置。",
+  "**语音与会议工具**：macOS 菜单栏应用、跨设备文字传输、本地录音、语音转文字。",
+  "**小型效率软件**：Chrome 扩展、命令行脚本、个人自动化工具。",
+]
+
+principles = [
+  "从自己的高频场景开始，不先做展示型 Demo。",
+  "音频、转写稿、配置和工作笔记这类个人数据，优先放在本地。",
+  "README 是产品的一部分。别人能安装、检查、修改，工具才算真的交出去。",
+]
+
+tech = [
+  "Swift",
+  "Rust / Tauri",
+  "Python",
+  "JavaScript",
+  "HTML / CSS",
+  "Shell",
+  "Node.js",
+  "WebSocket",
+  "Sparkle",
+  "Claude Code",
+  "Codex",
+]
+
+[github]
+owner = "bi-boo"
+
+[[featured_projects]]
+label = "手机输入，电脑输出"
+repo = "luobi-nextype"
+title = "落笔 Nextype"
+summary = "把手机变成电脑的输入入口。手机上打字或语音输入，文字直接出现在电脑光标处；支持多平台、端到端加密和自建中继服务器。"
+
+[[featured_projects]]
+label = "macOS 会议录音"
+repo = "meeting-recorder-pro"
+title = "会议录音 Pro"
+summary = "macOS 菜单栏录音工具，支持麦克风、系统声音、混合录制、定时录音、MP3 输出和本地保存。"
+
+[[featured_projects]]
+label = "Claude Code 个人配置"
+repo = "claude-code-config"
+title = "claude-code-config"
+summary = "我的 Claude Code 配置：`CLAUDE.md`、按需加载规则、Agent、记忆机制、Ghostty 配置和状态栏。"
+
+[[featured_projects]]
+label = "Claude Code Skill 合集"
+repo = "claude-model-fingerprint"
+title = "Claude Code Skills"
+summary = "内容创作、会议处理、API 脚本化、播客下载、模型指纹检测等日常工作 Skill。"
+
+[[featured_projects]]
+label = "职场材料处理工作流"
+repo = "workplace-skill-suite"
+title = "超出预期 - 职场三件套"
+summary = "三个 Skill：理解上级预期、从老板视角审查文档、把汇报材料生成 HTML。"
+
+[[featured_projects]]
+label = "浏览器快捷工具"
+repo = "chrome-extensions"
+title = "Chrome 扩展合集"
+summary = "视频倍速、音频倍速、AI 输入框样式等日常使用的小扩展。"
+
+[[other_projects]]
+repo = "mac-voice-input"
+title = "mac-voice-input"
+summary = "macOS 原生语音输入工具，基于 Swift 和火山引擎 ASR。"
+
+[[other_projects]]
+repo = "super-mario-sound-hooks"
+title = "super-mario-sound-hooks"
+summary = "给 Claude Code 的事件加音效反馈，包括启动、读文件、执行命令和任务完成。"
+

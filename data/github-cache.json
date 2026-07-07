@@ -1,0 +1,52 @@
+{
+  "repos": {
+    "chrome-extensions": {
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-05-31",
+      "archived": false
+    },
+    "claude-code-config": {
+      "language": "Shell",
+      "stars": 22,
+      "pushed_at": "2026-05-11",
+      "archived": false
+    },
+    "claude-model-fingerprint": {
+      "language": "Python",
+      "stars": 74,
+      "pushed_at": "2026-03-17",
+      "archived": false
+    },
+    "luobi-nextype": {
+      "language": "HTML",
+      "stars": 71,
+      "pushed_at": "2026-06-07",
+      "archived": false
+    },
+    "mac-voice-input": {
+      "language": "Swift",
+      "stars": 0,
+      "pushed_at": "2026-04-18",
+      "archived": false
+    },
+    "meeting-recorder-pro": {
+      "language": "Swift",
+      "stars": 0,
+      "pushed_at": "2026-07-04",
+      "archived": false
+    },
+    "super-mario-sound-hooks": {
+      "language": "Shell",
+      "stars": 3,
+      "pushed_at": "2026-03-13",
+      "archived": false
+    },
+    "workplace-skill-suite": {
+      "language": "HTML",
+      "stars": 2,
+      "pushed_at": "2026-05-16",
+      "archived": false
+    }
+  }
+}
