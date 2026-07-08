@@ -30,12 +30,4 @@
 - [mac-voice-input](https://github.com/bi-boo/mac-voice-input)：macOS 原生语音输入工具，基于 Swift 和火山引擎 ASR。（Swift · ★ 0 · 更新 2026-04-18）
 - [super-mario-sound-hooks](https://github.com/bi-boo/super-mario-sound-hooks)：给 Claude Code 的事件加音效反馈，包括启动、读文件、执行命令和任务完成。（Shell · ★ 3 · 更新 2026-03-13）
 
-## 我写工具的习惯
 
-- 从自己的高频场景开始，不先做展示型 Demo。
-- 音频、转写稿、配置和工作笔记这类个人数据，优先放在本地。
-- README 是产品的一部分。别人能安装、检查、修改，工具才算真的交出去。
-
-## 常用技术
-
-Swift、Rust / Tauri、Python、JavaScript、HTML / CSS、Shell、Node.js、WebSocket、Sparkle、Claude Code、Codex。
